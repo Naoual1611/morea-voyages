@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morea Voyages - Modèle Carnet</title>
+<style>
+  /* Couleurs */
+  :root {
+    --main-green: #2F6F73;
+    --bg-beige: #F1EBDF;
+    --text-dark: #333;
+  }
+
+  /* Reset basique */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-beige);
+    color: var(--text-dark);
+  }
+
+  /* Menu vertical */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background-color: var(--main-green);
+    padding-top: 30px;
+  }
+
+  .sidebar h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+  }
+
+  .sidebar a {
+    display: block;
+    color: #fff;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+
+  .sidebar a:hover {
+    background-color: rgba(255,255,255,0.2);
+  }
+
+  /* Contenu principal */
+  .main {
+    margin-left: 240px;
+    padding: 30px;
+  }
+
+  h1, h2, h3 {
+    color: var(--main-green);
+    margin-bottom: 10px;
+  }
+
+  .section {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+  }
+
+  /* Boutons */
+  .btn {
+    display: inline-block;
+    background-color: var(--main-green);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+  }
+
+  .btn:hover {
+    background-color: #245556;
+  }
+
+  /* Accordéon jour par jour */
+  .accordion {
+    background-color: #fff;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border: 1px solid rgba(0,0,0,0.1);
+  }
+
+  .panel {
+    padding: 0 15px;
+    display: none;
+    background-color: #fff;
+    border-left: 2px solid var(--main-green);
+    margin-bottom: 10px;
+  }
+
+  /* Responsive */
+  @media screen and (max-width: 768px) {
+    .sidebar { width: 100%; height: auto; position: relative; }
+    .main { margin-left: 0; padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>Morea Voyages</h2>
+  <a href="#accueil">🏠 Accueil</a>
+  <a href="#itineraire">📅 Itinéraire</a>
+  <a href="#hebergements">🏨 Hébergements</a>
+  <a href="#restaurants">🍴 Où manger</a>
+  <a href="#transports">🚗 Transports</a>
+  <a href="#cartes">📍 Cartes</a>
+  <a href="#infos">ℹ Infos pratiques</a>
+  <a href="#contacts">📞 Contacts</a>
+</div>
+
+<div class="main">
+
+  <!-- Accueil -->
+  <div id="accueil" class="section">
+    <h1>Road Trip Vietnam – Avril 2026</h1>
+    <p>Bienvenue dans votre carnet de voyage digital Morea. Vous trouverez ici votre itinéraire détaillé, vos hébergements et toutes vos bonnes adresses.</p>
+    <img src="https://via.placeholder.com/800x300" alt="Image couverture" style="width:100%; border-radius:8px; margin-top:15px;">
+  </div>
+
+  <!-- Itinéraire -->
+  <div id="itineraire" class="section">
+    <h2>Itinéraire</h2>
+    <div class="accordion">Jour 1 – Arrivée à Hanoï</div>
+    <div class="panel">
+      <p>Description de la journée, conseils, liens Maps, etc.</p>
+    </div>
+    <div class="accordion">Jour 2 – Baie d’Halong</div>
+    <div class="panel">
+      <p>Description de la journée, conseils, liens Maps, etc.</p>
+    </div>
+    <!-- Ajouter autant de jours que nécessaire -->
+  </div>
+
+  <!-- Hébergements -->
+  <div id="hebergements" class="section">
+    <h2>Hébergements</h2>
+    <h3>Sofitel Hanoi</h3>
+    <p>Adresse : 123 Rue Exemple – <a href="#" class="btn">Voir sur Maps</a></p>
+    <p>Téléphone : <a href="tel:+840000000000" class="btn">Appeler</a></p>
+    <p>Type de chambre : Deluxe</p>
+    <img src="https://via.placeholder.com/600x300" alt="Photo hôtel" style="width:100%; border-radius:8px; margin-top:10px;">
+  </div>
+
+  <!-- Restaurants -->
+  <div id="restaurants" class="section">
+    <h2>Où manger</h2>
+    <h3>Cuisine locale</h3>
+    <p>Nom restaurant – <a href="#" class="btn">Voir sur Maps</a></p>
+    <h3>Street food</h3>
+    <p>Nom – <a href="#" class="btn">Voir sur Maps</a></p>
+  </div>
+
+  <!-- Transports -->
+  <div id="transports" class="section">
+    <h2>Transports</h2>
+    <p>Vols, transferts, horaires, contacts chauffeur.</p>
+  </div>
+
+  <!-- Cartes -->
+  <div id="cartes" class="section">
+    <h2>Cartes</h2>
+    <p>Intégrer Google Maps ou liens vers les cartes.</p>
+  </div>
+
+  <!-- Infos pratiques -->
+  <div id="infos" class="section">
+    <h2>Infos pratiques</h2>
+    <p>Numéros d’urgence, conseils valise, monnaie, etc.</p>
+  </div>
+
+  <!-- Contacts -->
+  <div id="contacts" class="section">
+    <h2>Contacts</h2>
+    <p>Prestataires, guides, hôtels – téléphone / email cliquables.</p>
+  </div>
+
+</div>
+
+<script>
+  // Accordéon Itinéraire
+  var acc = document.getElementsByClassName("accordion");
+  for (var i = 0; i < acc.length; i++) {
+    acc[i].addEventListener("click", function() {
+      this.classList.toggle("active");
+      var panel = this.nextElementSibling;
+      if (panel.style.display === "block") {
+        panel.style.display = "none";
+      } else {
+        panel.style.display = "block";
+      }
+    });
+  }
+</script>
+
+</body>
+</html>
